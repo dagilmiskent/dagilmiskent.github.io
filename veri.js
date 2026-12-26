@@ -241,7 +241,7 @@ const VERI={
 ],
 "p": [
 0.0,
-12.5
+11.111
 ]
 },
 {
@@ -268,7 +268,7 @@ const VERI={
 ],
 "p": [
 14.286,
-12.5
+11.111
 ]
 },
 {
@@ -295,7 +295,7 @@ const VERI={
 ],
 "p": [
 28.571,
-12.5
+11.111
 ]
 },
 {
@@ -322,7 +322,7 @@ const VERI={
 ],
 "p": [
 42.857,
-12.5
+11.111
 ]
 },
 {
@@ -349,7 +349,7 @@ const VERI={
 ],
 "p": [
 57.143,
-12.5
+11.111
 ]
 },
 {
@@ -376,7 +376,7 @@ const VERI={
 ],
 "p": [
 71.429,
-12.5
+11.111
 ]
 },
 {
@@ -403,7 +403,7 @@ const VERI={
 ],
 "p": [
 85.714,
-12.5
+11.111
 ]
 },
 {
@@ -430,7 +430,7 @@ const VERI={
 ],
 "p": [
 100.0,
-12.5
+11.111
 ]
 },
 {
@@ -457,7 +457,7 @@ const VERI={
 ],
 "p": [
 0.0,
-25.0
+22.222
 ]
 },
 {
@@ -484,7 +484,7 @@ const VERI={
 ],
 "p": [
 14.286,
-25.0
+22.222
 ]
 },
 {
@@ -511,7 +511,7 @@ const VERI={
 ],
 "p": [
 28.571,
-25.0
+22.222
 ]
 },
 {
@@ -538,7 +538,7 @@ const VERI={
 ],
 "p": [
 42.857,
-25.0
+22.222
 ]
 },
 {
@@ -565,7 +565,7 @@ const VERI={
 ],
 "p": [
 57.143,
-25.0
+22.222
 ]
 },
 {
@@ -592,7 +592,7 @@ const VERI={
 ],
 "p": [
 71.429,
-25.0
+22.222
 ]
 },
 {
@@ -619,7 +619,7 @@ const VERI={
 ],
 "p": [
 85.714,
-25.0
+22.222
 ]
 },
 {
@@ -646,7 +646,7 @@ const VERI={
 ],
 "p": [
 100.0,
-25.0
+22.222
 ]
 },
 {
@@ -673,7 +673,7 @@ const VERI={
 ],
 "p": [
 0.0,
-37.5
+33.333
 ]
 },
 {
@@ -700,7 +700,7 @@ const VERI={
 ],
 "p": [
 14.286,
-37.5
+33.333
 ]
 },
 {
@@ -727,7 +727,7 @@ const VERI={
 ],
 "p": [
 28.571,
-37.5
+33.333
 ]
 },
 {
@@ -754,7 +754,7 @@ const VERI={
 ],
 "p": [
 42.857,
-37.5
+33.333
 ]
 },
 {
@@ -781,7 +781,7 @@ const VERI={
 ],
 "p": [
 57.143,
-37.5
+33.333
 ]
 },
 {
@@ -808,7 +808,7 @@ const VERI={
 ],
 "p": [
 71.429,
-37.5
+33.333
 ]
 },
 {
@@ -835,7 +835,7 @@ const VERI={
 ],
 "p": [
 85.714,
-37.5
+33.333
 ]
 },
 {
@@ -862,7 +862,7 @@ const VERI={
 ],
 "p": [
 100.0,
-37.5
+33.333
 ]
 },
 {
@@ -889,7 +889,7 @@ const VERI={
 ],
 "p": [
 0.0,
-50.0
+44.444
 ]
 },
 {
@@ -916,7 +916,7 @@ const VERI={
 ],
 "p": [
 14.286,
-50.0
+44.444
 ]
 },
 {
@@ -943,7 +943,7 @@ const VERI={
 ],
 "p": [
 28.571,
-50.0
+44.444
 ]
 },
 {
@@ -970,7 +970,7 @@ const VERI={
 ],
 "p": [
 42.857,
-50.0
+44.444
 ]
 },
 {
@@ -997,7 +997,7 @@ const VERI={
 ],
 "p": [
 57.143,
-50.0
+44.444
 ]
 },
 {
@@ -1024,7 +1024,7 @@ const VERI={
 ],
 "p": [
 71.429,
-50.0
+44.444
 ]
 },
 {
@@ -1051,7 +1051,7 @@ const VERI={
 ],
 "p": [
 85.714,
-50.0
+44.444
 ]
 },
 {
@@ -1078,7 +1078,7 @@ const VERI={
 ],
 "p": [
 100.0,
-50.0
+44.444
 ]
 },
 {
@@ -1105,7 +1105,7 @@ const VERI={
 ],
 "p": [
 0.0,
-62.5
+55.556
 ]
 },
 {
@@ -1132,7 +1132,7 @@ const VERI={
 ],
 "p": [
 14.286,
-62.5
+55.556
 ]
 },
 {
@@ -1159,7 +1159,7 @@ const VERI={
 ],
 "p": [
 28.571,
-62.5
+55.556
 ]
 },
 {
@@ -1186,7 +1186,7 @@ const VERI={
 ],
 "p": [
 42.857,
-62.5
+55.556
 ]
 },
 {
@@ -1213,7 +1213,7 @@ const VERI={
 ],
 "p": [
 57.143,
-62.5
+55.556
 ]
 },
 {
@@ -1240,7 +1240,7 @@ const VERI={
 ],
 "p": [
 71.429,
-62.5
+55.556
 ]
 },
 {
@@ -1267,7 +1267,7 @@ const VERI={
 ],
 "p": [
 85.714,
-62.5
+55.556
 ]
 },
 {
@@ -1294,7 +1294,7 @@ const VERI={
 ],
 "p": [
 100.0,
-62.5
+55.556
 ]
 },
 {
@@ -1321,7 +1321,7 @@ const VERI={
 ],
 "p": [
 0.0,
-75.0
+66.667
 ]
 },
 {
@@ -1348,7 +1348,7 @@ const VERI={
 ],
 "p": [
 14.286,
-75.0
+66.667
 ]
 },
 {
@@ -1375,7 +1375,7 @@ const VERI={
 ],
 "p": [
 28.571,
-75.0
+66.667
 ]
 },
 {
@@ -1402,7 +1402,7 @@ const VERI={
 ],
 "p": [
 42.857,
-75.0
+66.667
 ]
 },
 {
@@ -1429,7 +1429,7 @@ const VERI={
 ],
 "p": [
 57.143,
-75.0
+66.667
 ]
 },
 {
@@ -1456,7 +1456,7 @@ const VERI={
 ],
 "p": [
 71.429,
-75.0
+66.667
 ]
 },
 {
@@ -1483,7 +1483,7 @@ const VERI={
 ],
 "p": [
 85.714,
-75.0
+66.667
 ]
 },
 {
@@ -1510,7 +1510,7 @@ const VERI={
 ],
 "p": [
 100.0,
-75.0
+66.667
 ]
 },
 {
@@ -1537,7 +1537,7 @@ const VERI={
 ],
 "p": [
 0.0,
-87.5
+77.778
 ]
 },
 {
@@ -1564,7 +1564,7 @@ const VERI={
 ],
 "p": [
 14.286,
-87.5
+77.778
 ]
 },
 {
@@ -1591,7 +1591,7 @@ const VERI={
 ],
 "p": [
 28.571,
-87.5
+77.778
 ]
 },
 {
@@ -1613,7 +1613,7 @@ const VERI={
 ],
 "p": [
 42.857,
-87.5
+77.778
 ]
 },
 {
@@ -1640,7 +1640,7 @@ const VERI={
 ],
 "p": [
 57.143,
-87.5
+77.778
 ]
 },
 {
@@ -1667,7 +1667,7 @@ const VERI={
 ],
 "p": [
 71.429,
-87.5
+77.778
 ]
 },
 {
@@ -1694,7 +1694,34 @@ const VERI={
 ],
 "p": [
 85.714,
-87.5
+77.778
+]
+},
+{
+"no": "190",
+"yer": "yenice",
+"ad": "Kapı biçimli mezar taşı",
+"eski": "Lahit ya da mezar steli",
+"simdi": "Duvar taşı",
+"olcu": "80 × 65 cm",
+"durum": "Aşınmış",
+"malz": "Beyaz mermer",
+"nots": "Minare kaidesinde duvar taşı olarak yan yatırılmış kapı biçimli mezar steli (kapı taşı). İki kanatlı kapının dört panosu seçiliyor; panolarda baklava ve küçük kabartmalar, kanatların üstünde yelpaze gibi açılan yivli kemer aynası var. Frigya ve Galatya'da Roma döneminde yaygın bir mezar taşı türüdür. Aynı minarede çelenkli bir mezar taşı daha bulunuyor.",
+"f": [
+[
+"t/190a.jpg",
+1024,
+768
+],
+[
+"t/190b.jpg",
+1024,
+768
+]
+],
+"p": [
+0.0,
+100.0
 ]
 },
 {
@@ -1721,7 +1748,7 @@ const VERI={
 ],
 "p": [
 100.0,
-87.5
+77.778
 ]
 },
 {
@@ -1748,7 +1775,7 @@ const VERI={
 ],
 "p": [
 0.0,
-100.0
+88.889
 ]
 },
 {
@@ -1775,7 +1802,7 @@ const VERI={
 ],
 "p": [
 14.286,
-100.0
+88.889
 ]
 },
 {
@@ -1802,7 +1829,7 @@ const VERI={
 ],
 "p": [
 28.571,
-100.0
+88.889
 ]
 },
 {
@@ -1829,7 +1856,7 @@ const VERI={
 ],
 "p": [
 42.857,
-100.0
+88.889
 ]
 },
 {
@@ -1856,7 +1883,7 @@ const VERI={
 ],
 "p": [
 57.143,
-100.0
+88.889
 ]
 },
 {
@@ -1883,7 +1910,7 @@ const VERI={
 ],
 "p": [
 71.429,
-100.0
+88.889
 ]
 },
 {
@@ -1910,7 +1937,7 @@ const VERI={
 ],
 "p": [
 85.714,
-100.0
+88.889
 ]
 },
 {
@@ -1937,6 +1964,114 @@ const VERI={
 ],
 "p": [
 100.0,
+88.889
+]
+},
+{
+"no": "191",
+"yer": "sokak",
+"ad": "Aslanı andıran heykel",
+"eski": "Heykel",
+"simdi": "Çeşme süsü",
+"olcu": "45 × 42 cm",
+"durum": "Kırık",
+"malz": "Emin değilim",
+"nots": "Çeşmenin beton gövdesi üstüne oturtulmuş, çökmüş duran dört ayaklı hayvan heykeli. Duruşu ve gövdesi aslanı andırıyor. Başı ve ön yüzü yok. Altındaki betondan metal boru çıkıyor, önünde taş yalak duruyor. Mezar aslanı olabilir.",
+"f": [
+[
+"t/191a.jpg",
+1024,
+768
+],
+[
+"t/191b.jpg",
+768,
+1024
+]
+],
+"p": [
+14.286,
+100.0
+]
+},
+{
+"no": "192",
+"yer": "sokak",
+"ad": "Baş aşağı başlık",
+"eski": "Sütun başlığı",
+"simdi": "Köşe taşı",
+"olcu": "85 × 35 cm",
+"durum": "Aşınmış",
+"malz": "Beyaz mermer",
+"nots": "Bina köşesinde baş aşağı duran sütun başlığı. Üstte kalan küçük bölümde kıvrımlı iki volüt, altta geniş ve eğik yüzlü blok var. Bu biçimiyle Bizans dönemi iyonik impost başlığına benziyor. Yüzeyinde boya ve harç kalıntıları var.",
+"f": [
+[
+"t/192a.jpg",
+768,
+1024
+],
+[
+"t/192b.jpg",
+768,
+1024
+]
+],
+"p": [
+28.571,
+100.0
+]
+},
+{
+"no": "195",
+"yer": "sokak",
+"ad": "Bezemesi kazınmış basamak",
+"eski": "Yapı taşı",
+"simdi": "Basamak",
+"olcu": "95 × 32 cm",
+"durum": "Bezemesi kazınmış",
+"malz": "Beyaz mermer",
+"nots": "Konak merdiveninin ilk basamağında kullanılmış mermer blok. Alt bölümü bugün kaldırımın altında kalıyor. Belediye çalışması sırasında çekilen fotoğrafta ön yüzündeki kabartmanın keskiyle kazındığı, altta sivri yapraklar ile üç yuvarlak meyvenin kaldığı görülüyor. Taş basamak yapılırken bezemesi tıraşlanmış.",
+"f": [
+[
+"t/195a.jpg",
+768,
+1024
+],
+[
+"t/195b.jpg",
+768,
+1024
+]
+],
+"p": [
+42.857,
+100.0
+]
+},
+{
+"no": "186",
+"yer": "sokak",
+"ad": "Merdivendeki mermer blok",
+"eski": "Yapı taşı",
+"simdi": "Basamak",
+"olcu": "150 × 80 cm",
+"durum": "Aşınmış",
+"malz": "Beyaz mermer",
+"nots": "Beton blokla yapılmış ev merdiveninin arasına basamak olarak konmuş büyük beyaz mermer blok. Yan yüzünde yuvarlak bir delik var, eski bağlantı deliği olabilir. Kenarları aşınmış, yan yüzünde mavi boya izi var. 150 cm taşın uzunluğudur.",
+"f": [
+[
+"t/186a.jpg",
+768,
+1024
+],
+[
+"t/186b.jpg",
+768,
+1024
+]
+],
+"p": [
+57.143,
 100.0
 ]
 }
@@ -2134,9 +2269,9 @@ kulturevi:{ad:'Nasreddin Hoca Kültür Evi',tur:'Konak',f:'f/kulturevi.jpg',k:BF
  m:['Belediyenin onardığı konak 2020’de ziyarete açıldı. İçeride Sivrihisar’ın ev yaşamı, el sanatları ve 1208’de Hortu’da doğduğu kabul edilen Nasreddin Hoca anlatılıyor.','İşlenmiş taş daha kapıda karşılıyor: giriş merdiveninin basamağında.'],g:[['f/gravur_kahve.jpg','1861: Sivrihisar’da bir kahvehane','Grandsire, Le Tour du monde, 1861, kamu malı']],
  s:[['Belediye, Kültür Evi',BEL[1]+'sivrihisar-nasreddin-hoca-kultur-evi/']]},
 kilise:{ad:'Surp Yerrortutyun Kilisesi',tur:'Kilise',f:'f/kilise_dis.jpg',k:BF,oz:'Kayalıkların eteğinde bir Ermeni kilisesi.',
- m:['Adı “Kutsal Üçlü” anlamına geliyor, halk “Kızıl Kilise” de diyor. 1650’de yapılan kilise 1876 yangınında zarar gördü ve 1881’de mimar Mintes Panoyat yönetiminde yeniden inşa edildi.','Anadolu’nun en büyük kiliselerinden biri. Bugün kültür etkinlikleri için kullanılabiliyor.'],
- uy:'Kilisenin taşları henüz kaydedilmedi.',
- g:[['f/kilise_ic.jpg','İç mekân',BF],['f/kilise_gece.jpg','Gece ışıklandırması',BF],['f/pano_dag.jpg','Kilise ve Sivrihisar kayalıkları, 2012',DOS]],
+ m:['Adı “Kutsal Üçlü” anlamına geliyor, halk “Kızıl Kilise” de diyor. 1650’de yapılan kilise 1876 yangınında zarar gördü ve 1881’de mimar Mintes Panoyat yönetiminde yeniden inşa edildi.','Anadolu’nun en büyük kiliselerinden biri. Bugün kültür etkinlikleri için kullanılabiliyor.','Arka duvarın yukarısında daha eski görünen bir taş var. Üstünde yan yana duran iki kişi kabartılmış. Biçimi Roma dönemi mezar taşlarına benziyor.'],
+ uy:'Kilisenin taşları henüz kaydedilmedi.',bag:['kale','Kayalıkların üstünde: Sivrihisar Kalesi'],
+ g:[['f/kilise_kabartma.jpg','Arka duvardaki iki figürlü taş, 2007',DOS],['f/kilise_2007.jpg','Onarımdan önce, 2007',DOS],['f/kilise_ic.jpg','İç mekân',BF],['f/kilise_gece.jpg','Gece ışıklandırması',BF],['f/pano_dag.jpg','Kilise ve Sivrihisar kayalıkları, 2012',DOS]],
  s:[['Belediye, Ermeni Kilisesi',BEL[1]+'surp-yerrortutyun-ermeni-kilisesi/']]},
 akdogan:{ad:'Akdoğan Mescidi ve Çeşmesi',tur:'Cami',f:'f/akdogan.jpg',k:BF,oz:'Saat Kulesi’nin arkasında küçük bir mescit.',
  m:['Tek mekânlı, ahşap direkli bir mescit. Umur Bey oğlu Selçuk Bey’in vakfiyesi 15. yüzyıla ait. Belediye ise yapım yılını 1073 olarak veriyor.','Yanındaki sivri kemerli çeşmenin suyu dağdan geliyor. Çeşmenin köşesinde silmeli bir mermer blok duruyor.'],g:[],
@@ -2167,17 +2302,26 @@ hazinedar:{ad:'Hazinedar Camii',tur:'Cami',f:'f/hazinedar.jpg',k:BF,oz:'İçinde
  m:['Belediyeye göre camiyi 1274’te Selçuklu hazinedarı Necibüddin Mustafa yaptırdı. Bazı yayınlar yapıyı 15. yüzyıla tarihliyor.','İçinde Mekke, Medine ve Kudüs resimleri var. Dışarıda, pencerenin altında sarmal bezemeli bir mermer blok duruyor.','Güneyindeki çeşmenin duvarında kapı biçimli bir mezar taşı parçası var.'],
  g:[['f/hazinedar_kapi.jpg','Kapısı ve karşıda Hoşkadem Camii',BF]],s:[['Belediye, Hazinedar Camii',BEL[1]+'hazinedar-camii-hoskadem-camii/']],cesme:1},
 hoskadem:{ad:'Hoşkadem Camii',tur:'Cami',f:'f/hoskadem.jpg',k:BF,oz:'Bir mezar taşı pencerenin yanında.',
- m:['Hacı Hoşkadem’in yaptırdığı cami 15. yüzyıla tarihleniyor. Hazinedar Camii ile aynı meydanı paylaşıyor.','Bahçe girişinde iki sütun gövdesi kapı direği olmuş. Duvarda üçgen alınlıklı, rozetli bir mezar taşı duruyor.'],g:[],
+ m:['Hacı Hoşkadem’in yaptırdığı cami 15. yüzyıla tarihleniyor. Hazinedar Camii ile aynı meydanı paylaşıyor.','Bahçe girişinde iki sütun gövdesi kapı direği olmuş. Duvarda üçgen alınlıklı, rozetli bir mezar taşı duruyor.'],g:[['f/hoskadem_tugla.jpg','Tuğla ve taş bezeme, 2007',DOS]],
  s:[['Belediye, Hoşkadem Camii',BEL[1]+'hazinedar-camii-hoskadem-camii/'],['Eskişehir Turizm Rehberi','https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/eskisehir-turizm-rehberi_1547812770.pdf']]},
 hudayi:{ad:'Aziz Mahmud Hüdâyi Camii',tur:'Cami',f:'f/hudayi_ic.jpg',k:BF,oz:'Girişteki direkler mermer kaidelere oturuyor.',
  m:['Camiyi 1591’de, Sivrihisar’dan yetişen Aziz Mahmud Hüdâyi yaptırdı. Yapı 1890’larda yenilendiği için “Yeni Cami” diye de biliniyor.','Son cemaat yerinin ahşap direkleri silmeli mermer kaidelerin üstünde. Avluda yivli bir paye parçası duruyor.'],
  uy:'Taşların bir bölümü kaydedildi, tamamı değil.',g:[],s:[['Belediye, Aziz Mahmud Hüdâyi Camii',BEL[1]+'aziz-mahmud-hudayi-camii/'],['Eskişehir Turizm Rehberi','https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/eskisehir-turizm-rehberi_1547812770.pdf']]},
-yenice:{ad:'Yenice Camii ve Çeşmesi',tur:'Cami',f:'t/072b.jpg',k:PF,oz:'Minaresinde Yunanca yazılı bir mezar taşı.',
- m:['Minare kaidesindeki taşlardan biri, yan yatırılmış bir mezar taşı. Üzerinde çelenk, tarak, ayna ve iğ kabartmaları ile Yunanca bir yazı seçiliyor.','Yakınındaki çeşmenin yanında rozetli uzun bir blok oturma yeri olmuş. Cami ve çeşmenin tarihiyle ilgili yazılı bilgiye ulaşılamadı.'],g:[],s:[],cesme:1},
+yenice:{ad:'Yenice Camii ve Çeşmesi',tur:'Cami',f:'t/072b.jpg',k:PF,oz:'Minaresinde iki antik mezar taşı.',
+ m:['Minare kaidesindeki taşlardan biri, yan yatırılmış bir mezar taşı. Üzerinde çelenk, tarak, ayna ve iğ kabartmaları ile Yunanca bir yazı seçiliyor.','Aynı kaidede ikinci bir mezar taşı daha var. Bu taş iki kanatlı bir kapı biçiminde. Frigya ve Galatya’da Roma döneminde mezar taşları böyle yapılırdı. Kapı, ölünün evine açılan geçidi anlatıyor.','Yakınındaki çeşmenin yanında rozetli uzun bir blok oturma yeri olmuş. Cami ve çeşmenin tarihiyle ilgili yazılı bilgiye ulaşılamadı.'],g:[],s:[],cesme:1},
 zaimaga:{ad:'Zaimağa Konağı',tur:'Konak',f:'f/zaimaga.jpg',k:BF,oz:'Bakanlar Kurulu 1922’de burada toplandı.',
  m:['Kurtuluş Savaşı sırasında Bakanlar Kurulu, Ankara dışındaki ilk toplantısını burada yaptı. Mustafa Kemal ve bakanlar 24 Mart 1922’de Sivrihisar’a gelip ateşkes önerisini görüştü.','Belediyenin anlatımına göre konağın sokaktan çıkılan çift yönlü merdiveni devşirme mermerle kaplı.'],g:[],s:[['Belediye, Zaimağa Konağı',BEL[1]+'zaim-aga-konagi/']]},
 anitsutun:{ad:'Seyir Alanı Anıt Sütunu',tur:'Anıt',f:'t/001b.jpg',k:PF,oz:'Baş aşağı duran bir başlık, üstünde sütun.',
- m:['İlçeye yukarıdan bakan alanda tek başına duran sütun, ters çevrilmiş bir mermer başlığın üstünde yükseliyor.','Çevrede anlatılana göre önce belediye binasının önündeydi, sonra mezarlığa, oradan da buraya taşındı.'],g:[['f/pano_sehir.jpg','Sivrihisar, 2012',DOS]],s:[]},
+ m:['İlçeye yukarıdan bakan alanda tek başına duran sütun, ters çevrilmiş bir mermer başlığın üstünde yükseliyor.','Çevrede anlatılana göre önce belediye binasının önündeydi, sonra mezarlığa, oradan da buraya taşındı.','2007’de çekilen bir fotoğrafta, Sivrihisar’da baş aşağı duran çok benzer bir başlık daha görülüyor. O başlığın bugün nerede olduğu bilinmiyor.'],g:[['f/baslik_2007.jpg','Benzer başlık, 2007',DOS],['f/pano_sehir.jpg','Sivrihisar, 2012',DOS]],s:[]},
+eskihamam:{ad:'Eski hamam',tur:'Hamam',f:'f/hamam_ic.jpg',k:DOS,oz:'Kubbenin altında 1868 yazıyor.',
+ m:['Kilisenin batısında, yamaçta duran harap bir hamam. Kaynaklarda Ermeni Hamamı adıyla geçiyor. Kubbeyi taşıyan kemerlerin arasında 1868 tarihi okunuyor.','Duvarlarda su akıtmak için delinmiş mermer levhalar duruyor. İkisinin üstünde yaprak kabartması var. Birinde kabartmanın çoğu kırılmış.'],
+ uy:'Fotoğraflar 2007’den. Hamamın taşları henüz kaydedilmedi.',
+ g:[['f/hamam_dis.jpg','Hamamın dışı ve kubbeleri, 2007',DOS],['f/hamam_kubbe.jpg','Kubbe ve 1868 tarihi, 2007',DOS],['f/hamam_ayna.jpg','Kabartmalı mermer levha, 2007',DOS]],
+ s:[KKD],bag:['kilise','Yakınında: Surp Yerrortutyun Kilisesi']},
+kale:{ad:'Sivrihisar Kalesi',tur:'Kale',f:'f/kale.jpg',k:PF,oz:'Kente adını veren kayalıkların üstünde.',
+ m:['Kaynaklar kaleyi Bizans imparatoru Iustinianos dönemine (527-565) tarihliyor ve bu dönemde Pessinus’tan malzeme getirildiğini yazıyor.','Proje ekibi 26 Aralık 2026’da kalede devşirme taş aradı. Moloz taş duvarlar, tuğla kemer kalıntısı ve yuvarlak bir burç görüldü. Yazılı ya da bezemeli bir antik taşa rastlanmadı.'],
+ g:[['f/kale_burc.jpg','Yuvarlak burç',PF],['f/kale_tugla.jpg','Tuğla kemer kalıntısı',PF],['f/kale_duvar.jpg','Moloz taş duvar ve harç',PF]],
+ s:[['S. Aktaş Batar, Gazi Akademik Bakış, 38, 2026, s. 254','https://dergipark.org.tr/tr/download/article-file/6122570']],bag:['kilise','Kayalıkların eteğinde: Surp Yerrortutyun Kilisesi']},
 sokak:{ad:'Sokakta kalan taşlar',tur:'Sokak',f:'t/147b.jpg',k:PF,oz:'Korunmasız oldukları için yerleri gösterilmiyor.',
  m:['Bazı taşlar bir yapının parçası değil. Kaldırım kenarında, duvar dibinde ya da bir evin köşesinde duruyorlar.','Korunmasız oldukları için tam yerleri bu sitede gösterilmiyor. Bir taş görürseniz yerinden oynatmayın, belediyeye haber verin.'],g:[],s:[]}
 };
