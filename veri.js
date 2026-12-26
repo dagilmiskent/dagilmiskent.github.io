@@ -2253,13 +2253,13 @@ const VERI={
 ]
 };
 const BEL=['Sivrihisar Belediyesi gezi rehberi','https://sivrihisar.bel.tr/sivrihisar/gezi-rehberi/'];
-const DOS='Dosseman, Wikimedia Commons, CC BY-SA 4.0',BF='Sivrihisar Belediyesi',PF='Proje arşivi';
+const DOS='Dosseman, Wikimedia Commons, CC BY-SA 4.0',BF='Sivrihisar Belediyesi',PF='Proje arşivi',ML='Mark Landon, Wikimedia Commons, CC BY 4.0';
 const KKD=['Sivrihisar geleneksel kent dokusu makalesi','https://www.researchgate.net/publication/350208590_SIVRIHISAR_GELENEKSEL_KENT_DOKUSUNUN_KORUMA_BAGLAMINDA_DEGERLENDIRILMESI'];
 const YER={
 ulu:{ad:'Ulu Cami',tur:'Cami',f:'f/ulu_gece.jpg',k:BF,oz:'Antik başlıklar 67 ahşap direğin arasında.',
  m:['En eski kitabesi 1231-32 tarihli. Yapı bugünkü biçimini 1274’te Emineddin Mikail döneminde aldı, 1440’ta Hızır Bey onarttı. UNESCO Dünya Mirası Listesi’nde yer alıyor.','Çatıyı 67 ahşap direk taşıyor. Bu direklerin 19’unun üstünde mermer sütun başlığı var. Başlıkların Pessinus’tan getirildiği yaygın bir görüş.','Ceviz minber 1924’te Kılıç Mescidi’nden buraya taşındı. O mescitten geriye yalnızca minaresi kaldı.'],
  uy:'Cami restorasyonda olduğu için içerideki taşlar yerinde kaydedilemedi. Bilgiler ve fotoğraflar kaynaklardan alındı.',
- g:[['f/ulu_baslik.jpg','Ahşap direğin üstünde mermer başlık',DOS],['f/ulu_ic.jpg','Direkler ve mermer altlıklar',BF],['f/ulu_mahfil.jpg','Mahfilden direk başlıkları',BF],['f/ulu_minber.jpg','Kılıç Mescidi’nden gelen minber',DOS],['f/ulu_kilim.jpg','Restorasyondan önce, 2012',DOS],['f/alemsah.jpg','Hemen yanında: Alemşah Kümbeti, 1328',BF],['f/alemsah_kapi.jpg','Alemşah Kümbeti’nin taç kapısı',BF]],
+ g:[['f/ulu_baslik.jpg','Ahşap direğin üstünde mermer başlık',DOS],['f/ulu_ic.jpg','Direkler ve mermer altlıklar',BF],['f/ulu_mahfil.jpg','Mahfilden direk başlıkları',BF],['f/ulu_minber.jpg','Kılıç Mescidi’nden gelen minber',DOS],['f/ulu_2007.jpg','Avlu ve kapı, 2007',DOS],['f/ulu_kilim.jpg','Restorasyondan önce, 2012',DOS],['f/alemsah.jpg','Hemen yanında: Alemşah Kümbeti, 1328',BF],['f/alemsah_kapi.jpg','Alemşah Kümbeti’nin taç kapısı',BF]],
  s:[['Belediye, Ulu Cami',BEL[1]+'sivrihisar-ulu-camii/']],bag:['kilic','Minberin geldiği yer: Kılıç Mescidi Minaresi']},
 kilic:{ad:'Kılıç Mescidi Minaresi',tur:'Minare',f:'f/kilic_genel.jpg',k:BF,oz:'Mescidi yok olmuş, minaresi ayakta.',
  m:['Halk arasında “Camisiz Minare” deniyor. Ahşap mescidi yıkılmış, geriye çini kuşaklı bu minare kalmış.','Adı için iki anlatı var. Birine göre ilçe kılıçla alınmış ve ilk hutbe burada okunmuş. Öbürüne göre ad, Oğuz boylarından Kılıç aşiretinden geliyor. Araştırmacı Tahsin Özalp yapıyı 12. yüzyıla tarihliyor.','Kaidesine yakından bakın. Alt sıradaki bir blokta daire içinde haça benzer bir kabartma duruyor.'],
@@ -2291,7 +2291,7 @@ seydiler:{ad:'Seydiler Hamamı',tur:'Hamam',f:'t/050b.jpg',k:PF,oz:'Dört mermer
  m:['Kaynaklar hamamı Nuriye Bacı’nın yaptırdığını yazıyor ama tarihte ayrılıyor: 14. yüzyıl ya da 1490. Ahşap soyunmalık 17. yüzyılda eklenmiş.','Soyunmalığın galerisini dört mermer sütun taşıyor. Üstlerinde akantus yapraklı başlıklar var. Üçünün altındaki kaide de aslında ters çevrilmiş bir sütun başlığı.','Burada kaydedilen 11 taşın hiçbiri “kırık” durumda değil.'],
  g:[],s:[['Tarih Gezisi, Seydiler Hamamı','https://tarihgezisi.com/hamamlar/seydiler-hamami-sivrihisar-eskisehir/']]},
 seyitmahmud:{ad:'Seyyid Mahmud Süzani Türbesi',tur:'Türbe',f:'t/026b.jpg',k:PF,oz:'Bahçesinde sütun başlıkları bekliyor.',
- m:['Selçuklu dönemi âlimi Seyyid Şeyh Mahmud Süzani’nin külliyesinden türbe ve mescit kalmış. İki katlı yapıya eyvanlı bir girişten çıkılıyor.','Bahçesindeki üç sütun başlığı ve kabartmalı levha açıkta duruyor. İki başlık, Ulu Cami’nin direklerindeki kıvrımlı başlıkları andırıyor.'],g:[],
+ m:['Selçuklu dönemi âlimi Seyyid Şeyh Mahmud Süzani’nin külliyesinden türbe ve mescit kalmış. İki katlı yapıya eyvanlı bir girişten çıkılıyor.','Bahçesindeki üç sütun başlığı ve kabartmalı levha açıkta duruyor. İki başlık, Ulu Cami’nin direklerindeki kıvrımlı başlıkları andırıyor.'],g:[['f/suzani_2007.jpg','Türbenin onarımı, 2007',DOS]],
  s:[['Belediye, Süzani Külliyesi',BEL[1]+'seyyid-seyh-mahmud-suzani-kulliyesi-ve-turbesi/']]},
 kursunlu:{ad:'Kurşunlu Cami ve Çeşmesi',tur:'Cami',f:'f/kursunlu_cesme.jpg',k:DOS,oz:'Çeşmenin yanında kocaman bir lahit.',
  m:['Şeyh Baba Yusuf’un yaptırdığı caminin kitabesi 1492’yi gösteriyor. Yerinde daha önce 1343 tarihli bir mescit vardı.','Önündeki çeşmenin sütunları mermer. Soldaki sütun, ters çevrilmiş bir başlığın üstünde duruyor. Çeşmenin yanında beşik çatı kapaklı bir lahit var.','1861’de basılan bir Fransız dergisi, Sivrihisar’da “çeşme olarak kullanılan Yunan mezarı”nı çizmiş. Çizimdeki lahdin bu lahit olup olmadığı bilinmiyor.'],
@@ -2300,7 +2300,7 @@ kursunlu:{ad:'Kurşunlu Cami ve Çeşmesi',tur:'Cami',f:'f/kursunlu_cesme.jpg',k
  s:[['Kültür Portalı, Kurşunlu Cami','https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/kursunlu-camii-sivrihisar'],['Le Tour du monde, 1861','https://fr.wikisource.org/wiki/Excursion_agricole_dans_le_nord_de_l%E2%80%99Anatolie']],cesme:1},
 hazinedar:{ad:'Hazinedar Camii',tur:'Cami',f:'f/hazinedar.jpg',k:BF,oz:'İçinde Kâbe resmi, önünde bezemeli blok.',
  m:['Belediyeye göre camiyi 1274’te Selçuklu hazinedarı Necibüddin Mustafa yaptırdı. Bazı yayınlar yapıyı 15. yüzyıla tarihliyor.','İçinde Mekke, Medine ve Kudüs resimleri var. Dışarıda, pencerenin altında sarmal bezemeli bir mermer blok duruyor.','Güneyindeki çeşmenin duvarında kapı biçimli bir mezar taşı parçası var.'],
- g:[['f/hazinedar_kapi.jpg','Kapısı ve karşıda Hoşkadem Camii',BF]],s:[['Belediye, Hazinedar Camii',BEL[1]+'hazinedar-camii-hoskadem-camii/']],cesme:1},
+ g:[['f/hazinedar_2007.jpg','Hazinedar Camii, 2007',DOS],['f/hazinedar_kapi.jpg','Kapısı ve karşıda Hoşkadem Camii',BF]],s:[['Belediye, Hazinedar Camii',BEL[1]+'hazinedar-camii-hoskadem-camii/']],cesme:1},
 hoskadem:{ad:'Hoşkadem Camii',tur:'Cami',f:'f/hoskadem.jpg',k:BF,oz:'Bir mezar taşı pencerenin yanında.',
  m:['Hacı Hoşkadem’in yaptırdığı cami 15. yüzyıla tarihleniyor. Hazinedar Camii ile aynı meydanı paylaşıyor.','Bahçe girişinde iki sütun gövdesi kapı direği olmuş. Duvarda üçgen alınlıklı, rozetli bir mezar taşı duruyor.'],g:[['f/hoskadem_tugla.jpg','Tuğla ve taş bezeme, 2007',DOS]],
  s:[['Belediye, Hoşkadem Camii',BEL[1]+'hazinedar-camii-hoskadem-camii/'],['Eskişehir Turizm Rehberi','https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/eskisehir-turizm-rehberi_1547812770.pdf']]},
@@ -2313,6 +2313,10 @@ zaimaga:{ad:'Zaimağa Konağı',tur:'Konak',f:'f/zaimaga.jpg',k:BF,oz:'Bakanlar 
  m:['Kurtuluş Savaşı sırasında Bakanlar Kurulu, Ankara dışındaki ilk toplantısını burada yaptı. Mustafa Kemal ve bakanlar 24 Mart 1922’de Sivrihisar’a gelip ateşkes önerisini görüştü.','Belediyenin anlatımına göre konağın sokaktan çıkılan çift yönlü merdiveni devşirme mermerle kaplı.'],g:[],s:[['Belediye, Zaimağa Konağı',BEL[1]+'zaim-aga-konagi/']]},
 anitsutun:{ad:'Seyir Alanı Anıt Sütunu',tur:'Anıt',f:'t/001b.jpg',k:PF,oz:'Baş aşağı duran bir başlık, üstünde sütun.',
  m:['İlçeye yukarıdan bakan alanda tek başına duran sütun, ters çevrilmiş bir mermer başlığın üstünde yükseliyor.','Çevrede anlatılana göre önce belediye binasının önündeydi, sonra mezarlığa, oradan da buraya taşındı.','2007’de çekilen bir fotoğrafta, Sivrihisar’da baş aşağı duran çok benzer bir başlık daha görülüyor. O başlığın bugün nerede olduğu bilinmiyor.'],g:[['f/baslik_2007.jpg','Benzer başlık, 2007',DOS],['f/pano_sehir.jpg','Sivrihisar, 2012',DOS]],s:[]},
+pessinus:{ad:'Pessinus',tur:'Antik kent',f:'f/pes_sutunlar.jpg',k:'Nabbegat, Wikimedia Commons, CC BY 4.0',oz:'Taşların çoğunun geldiği düşünülen kent.',
+ m:['Pessinus’un kalıntıları bugün Ballıhisar’da, evlerin arasında duruyor. Tapınağın alt duvarları, tiyatronun basamakları ve kırık sütunlar hâlâ görülebiliyor.','Ballıhisar’daki açık hava müzesinde kapı biçimli mezar taşları da var. Birinin üstünde yatan bir aslan duruyor. Sivrihisar’da bir çeşmenin üstündeki başsız heykel bu aslana, Yenice Camii’nin minaresindeki taş da oradaki kapılara benziyor.'],
+ g:[['f/pes_aslan.jpg','Üstünde aslan yatan kapı biçimli mezar anıtı',ML],['f/pes_kapi.jpg','Yelpaze süslü kapı biçimli mezar taşı',ML],['f/pes_tapinak.jpg','Tapınağın alt duvarları, 1993',ML],['f/pes_tiyatro.jpg','Tapınağın önündeki tiyatro basamakları, 1993',ML],['f/pes_muze.jpg','Pessinus buluntuları, Eskişehir Arkeoloji Müzesi','Harald the Bard, Wikimedia Commons, CC BY-SA 4.0']],
+ s:[]},
 eskihamam:{ad:'Eski hamam',tur:'Hamam',f:'f/hamam_ic.jpg',k:DOS,oz:'Kubbenin altında 1868 yazıyor.',
  m:['Kilisenin batısında, yamaçta duran harap bir hamam. Kaynaklarda Ermeni Hamamı adıyla geçiyor. Kubbeyi taşıyan kemerlerin arasında 1868 tarihi okunuyor.','Duvarlarda su akıtmak için delinmiş mermer levhalar duruyor. İkisinin üstünde yaprak kabartması var. Birinde kabartmanın çoğu kırılmış.'],
  uy:'Fotoğraflar 2007’den. Hamamın taşları henüz kaydedilmedi.',
@@ -2325,3 +2329,5 @@ kale:{ad:'Sivrihisar Kalesi',tur:'Kale',f:'f/kale.jpg',k:PF,oz:'Kente adını ve
 sokak:{ad:'Sokakta kalan taşlar',tur:'Sokak',f:'t/147b.jpg',k:PF,oz:'Korunmasız oldukları için yerleri gösterilmiyor.',
  m:['Bazı taşlar bir yapının parçası değil. Kaldırım kenarında, duvar dibinde ya da bir evin köşesinde duruyorlar.','Korunmasız oldukları için tam yerleri bu sitede gösterilmiyor. Bir taş görürseniz yerinden oynatmayın, belediyeye haber verin.'],g:[],s:[]}
 };
+
+const BNZ={'190':['f/pes_kapi.jpg','Pessinus’ta bir benzeri','Ballıhisar’daki açık hava müzesinde duran kapı biçimli mezar taşı. Yelpaze süsü ve dört panolu kapı iki taşta da var.',ML],'191':['f/pes_aslan.jpg','Pessinus’ta bir benzeri','Ballıhisar’daki açık hava müzesinde bir mezar anıtının üstünde yatan aslan. Çeşmedeki heykelin gövdesi ve arka bacakları buna benziyor.',ML]};
