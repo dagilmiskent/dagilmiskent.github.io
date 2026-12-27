@@ -241,7 +241,7 @@ const VERI={
 ],
 "p": [
 0.0,
-11.111
+9.091
 ]
 },
 {
@@ -268,7 +268,7 @@ const VERI={
 ],
 "p": [
 14.286,
-11.111
+9.091
 ]
 },
 {
@@ -295,7 +295,7 @@ const VERI={
 ],
 "p": [
 28.571,
-11.111
+9.091
 ]
 },
 {
@@ -322,7 +322,7 @@ const VERI={
 ],
 "p": [
 42.857,
-11.111
+9.091
 ]
 },
 {
@@ -349,7 +349,7 @@ const VERI={
 ],
 "p": [
 57.143,
-11.111
+9.091
 ]
 },
 {
@@ -376,7 +376,7 @@ const VERI={
 ],
 "p": [
 71.429,
-11.111
+9.091
 ]
 },
 {
@@ -403,7 +403,7 @@ const VERI={
 ],
 "p": [
 85.714,
-11.111
+9.091
 ]
 },
 {
@@ -430,7 +430,7 @@ const VERI={
 ],
 "p": [
 100.0,
-11.111
+9.091
 ]
 },
 {
@@ -457,7 +457,7 @@ const VERI={
 ],
 "p": [
 0.0,
-22.222
+18.182
 ]
 },
 {
@@ -484,7 +484,7 @@ const VERI={
 ],
 "p": [
 14.286,
-22.222
+18.182
 ]
 },
 {
@@ -511,7 +511,7 @@ const VERI={
 ],
 "p": [
 28.571,
-22.222
+18.182
 ]
 },
 {
@@ -538,7 +538,7 @@ const VERI={
 ],
 "p": [
 42.857,
-22.222
+18.182
 ]
 },
 {
@@ -565,7 +565,7 @@ const VERI={
 ],
 "p": [
 57.143,
-22.222
+18.182
 ]
 },
 {
@@ -592,7 +592,7 @@ const VERI={
 ],
 "p": [
 71.429,
-22.222
+18.182
 ]
 },
 {
@@ -619,7 +619,7 @@ const VERI={
 ],
 "p": [
 85.714,
-22.222
+18.182
 ]
 },
 {
@@ -646,7 +646,7 @@ const VERI={
 ],
 "p": [
 100.0,
-22.222
+18.182
 ]
 },
 {
@@ -673,7 +673,7 @@ const VERI={
 ],
 "p": [
 0.0,
-33.333
+27.273
 ]
 },
 {
@@ -700,7 +700,7 @@ const VERI={
 ],
 "p": [
 14.286,
-33.333
+27.273
 ]
 },
 {
@@ -727,7 +727,7 @@ const VERI={
 ],
 "p": [
 28.571,
-33.333
+27.273
 ]
 },
 {
@@ -754,7 +754,7 @@ const VERI={
 ],
 "p": [
 42.857,
-33.333
+27.273
 ]
 },
 {
@@ -781,7 +781,7 @@ const VERI={
 ],
 "p": [
 57.143,
-33.333
+27.273
 ]
 },
 {
@@ -808,7 +808,7 @@ const VERI={
 ],
 "p": [
 71.429,
-33.333
+27.273
 ]
 },
 {
@@ -835,7 +835,7 @@ const VERI={
 ],
 "p": [
 85.714,
-33.333
+27.273
 ]
 },
 {
@@ -862,7 +862,7 @@ const VERI={
 ],
 "p": [
 100.0,
-33.333
+27.273
 ]
 },
 {
@@ -889,7 +889,7 @@ const VERI={
 ],
 "p": [
 0.0,
-44.444
+36.364
 ]
 },
 {
@@ -916,7 +916,7 @@ const VERI={
 ],
 "p": [
 14.286,
-44.444
+36.364
 ]
 },
 {
@@ -943,7 +943,7 @@ const VERI={
 ],
 "p": [
 28.571,
-44.444
+36.364
 ]
 },
 {
@@ -970,7 +970,7 @@ const VERI={
 ],
 "p": [
 42.857,
-44.444
+36.364
 ]
 },
 {
@@ -997,7 +997,7 @@ const VERI={
 ],
 "p": [
 57.143,
-44.444
+36.364
 ]
 },
 {
@@ -1024,7 +1024,34 @@ const VERI={
 ],
 "p": [
 71.429,
-44.444
+36.364
+]
+},
+{
+"no": "300",
+"yer": "seyitmahmud",
+"ad": "Kapı biçimli mezar taşı",
+"eski": "Lahit ya da mezar steli",
+"simdi": "Türbe duvarının dibinde",
+"olcu": "90 × 60 cm",
+"durum": "Aşınmış",
+"malz": "Beyaz mermer",
+"nots": "Türbenin içinde, arka duvarın dibinde dik duran kapı biçimli mezar taşı. Kemerli çerçevenin içinde iki kanatlı bir kapı, iki yanında başlıklı sütunceler var. Kapı biçimli mezar taşları Pessinus'ta da bilinen bir tür olduğu için Roma dönemi olabilir. Yazıt gözlemlenemedi. Yanında iri bir düz taş ile iki küçük taş daha duruyor. Orhan Keskin'in Sivrihisar kitabında türbenin mermer mihrabı olarak geçiyor (s. 251).",
+"f": [
+[
+"t/300a.jpg",
+768,
+1024
+],
+[
+"t/300b.jpg",
+768,
+1024
+]
+],
+"p": [
+71.429,
+100.0
 ]
 },
 {
@@ -1051,7 +1078,7 @@ const VERI={
 ],
 "p": [
 85.714,
-44.444
+36.364
 ]
 },
 {
@@ -1078,7 +1105,7 @@ const VERI={
 ],
 "p": [
 100.0,
-44.444
+36.364
 ]
 },
 {
@@ -1105,7 +1132,7 @@ const VERI={
 ],
 "p": [
 0.0,
-55.556
+45.455
 ]
 },
 {
@@ -1132,7 +1159,7 @@ const VERI={
 ],
 "p": [
 14.286,
-55.556
+45.455
 ]
 },
 {
@@ -1159,7 +1186,7 @@ const VERI={
 ],
 "p": [
 28.571,
-55.556
+45.455
 ]
 },
 {
@@ -1186,7 +1213,7 @@ const VERI={
 ],
 "p": [
 42.857,
-55.556
+45.455
 ]
 },
 {
@@ -1213,7 +1240,7 @@ const VERI={
 ],
 "p": [
 57.143,
-55.556
+45.455
 ]
 },
 {
@@ -1240,7 +1267,7 @@ const VERI={
 ],
 "p": [
 71.429,
-55.556
+45.455
 ]
 },
 {
@@ -1267,7 +1294,7 @@ const VERI={
 ],
 "p": [
 85.714,
-55.556
+45.455
 ]
 },
 {
@@ -1294,7 +1321,7 @@ const VERI={
 ],
 "p": [
 100.0,
-55.556
+45.455
 ]
 },
 {
@@ -1321,7 +1348,7 @@ const VERI={
 ],
 "p": [
 0.0,
-66.667
+54.545
 ]
 },
 {
@@ -1348,7 +1375,7 @@ const VERI={
 ],
 "p": [
 14.286,
-66.667
+54.545
 ]
 },
 {
@@ -1375,7 +1402,7 @@ const VERI={
 ],
 "p": [
 28.571,
-66.667
+54.545
 ]
 },
 {
@@ -1402,7 +1429,7 @@ const VERI={
 ],
 "p": [
 42.857,
-66.667
+54.545
 ]
 },
 {
@@ -1429,7 +1456,7 @@ const VERI={
 ],
 "p": [
 57.143,
-66.667
+54.545
 ]
 },
 {
@@ -1456,7 +1483,7 @@ const VERI={
 ],
 "p": [
 71.429,
-66.667
+54.545
 ]
 },
 {
@@ -1483,7 +1510,7 @@ const VERI={
 ],
 "p": [
 85.714,
-66.667
+54.545
 ]
 },
 {
@@ -1510,7 +1537,7 @@ const VERI={
 ],
 "p": [
 100.0,
-66.667
+54.545
 ]
 },
 {
@@ -1537,7 +1564,7 @@ const VERI={
 ],
 "p": [
 0.0,
-77.778
+63.636
 ]
 },
 {
@@ -1564,7 +1591,7 @@ const VERI={
 ],
 "p": [
 14.286,
-77.778
+63.636
 ]
 },
 {
@@ -1591,7 +1618,7 @@ const VERI={
 ],
 "p": [
 28.571,
-77.778
+63.636
 ]
 },
 {
@@ -1613,7 +1640,7 @@ const VERI={
 ],
 "p": [
 42.857,
-77.778
+63.636
 ]
 },
 {
@@ -1640,7 +1667,7 @@ const VERI={
 ],
 "p": [
 57.143,
-77.778
+63.636
 ]
 },
 {
@@ -1667,7 +1694,7 @@ const VERI={
 ],
 "p": [
 71.429,
-77.778
+63.636
 ]
 },
 {
@@ -1694,7 +1721,7 @@ const VERI={
 ],
 "p": [
 85.714,
-77.778
+63.636
 ]
 },
 {
@@ -1721,7 +1748,7 @@ const VERI={
 ],
 "p": [
 0.0,
-100.0
+81.818
 ]
 },
 {
@@ -1748,7 +1775,7 @@ const VERI={
 ],
 "p": [
 100.0,
-77.778
+63.636
 ]
 },
 {
@@ -1775,7 +1802,7 @@ const VERI={
 ],
 "p": [
 0.0,
-88.889
+72.727
 ]
 },
 {
@@ -1802,7 +1829,7 @@ const VERI={
 ],
 "p": [
 14.286,
-88.889
+72.727
 ]
 },
 {
@@ -1829,7 +1856,7 @@ const VERI={
 ],
 "p": [
 28.571,
-88.889
+72.727
 ]
 },
 {
@@ -1856,7 +1883,7 @@ const VERI={
 ],
 "p": [
 42.857,
-88.889
+72.727
 ]
 },
 {
@@ -1883,7 +1910,7 @@ const VERI={
 ],
 "p": [
 57.143,
-88.889
+72.727
 ]
 },
 {
@@ -1910,7 +1937,7 @@ const VERI={
 ],
 "p": [
 71.429,
-88.889
+72.727
 ]
 },
 {
@@ -1937,7 +1964,7 @@ const VERI={
 ],
 "p": [
 85.714,
-88.889
+72.727
 ]
 },
 {
@@ -1964,7 +1991,7 @@ const VERI={
 ],
 "p": [
 100.0,
-88.889
+72.727
 ]
 },
 {
@@ -1991,7 +2018,7 @@ const VERI={
 ],
 "p": [
 14.286,
-100.0
+81.818
 ]
 },
 {
@@ -2018,7 +2045,7 @@ const VERI={
 ],
 "p": [
 28.571,
-100.0
+81.818
 ]
 },
 {
@@ -2045,7 +2072,7 @@ const VERI={
 ],
 "p": [
 42.857,
-100.0
+81.818
 ]
 },
 {
@@ -2066,6 +2093,443 @@ const VERI={
 ],
 [
 "t/186b.jpg",
+768,
+1024
+]
+],
+"p": [
+57.143,
+81.818
+]
+},
+{
+"no": "402b",
+"yer": "elcik",
+"ad": "Yazılı kemer",
+"eski": "Yazılı taş",
+"simdi": "Duvar taşı",
+"olcu": "35 × 25 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Cami duvarında, sıva ve boya altında kalmış yazılı taş. Üçgen çatının altında yuvarlak bir kemer, kemerin üstünde boydan boya Yunan harflerine benzeyen tek satır yazı var. Çatı ile kemer arasında bitkisel kabartma görülüyor. Harfler boyayla dolduğu için yazı okunamadı. Harflerin ince uzun ve sıkışık biçimi nedeniyle Bizans dönemi olabilir.",
+"f": [
+[
+"t/402ba.jpg",
+1024,
+768
+],
+[
+"t/402bb.jpg",
+768,
+1024
+]
+],
+"p": [
+71.429,
+81.818
+],
+"kn": "402"
+},
+{
+"no": "405",
+"yer": "elcik",
+"ad": "Kapı biçimli mezar taşı",
+"eski": "Lahit ya da mezar steli",
+"simdi": "Duvar taşı",
+"olcu": "41 × 41 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Cami duvarının en alt sırasında duran kapı biçimli mezar taşı. İki kanatlı kapının panoları, ortalarında tokmak ya da kilit yerine benzeyen kabartmalar, alt panolarda bitkisel süs seçiliyor. İki yanında silmeli çerçeve var. Kapı biçimli mezar taşları Frigya ve Galatya'da Roma döneminde yaygındır. Alt kenarı zemine gömülü.",
+"f": [
+[
+"t/405a.jpg",
+768,
+1024
+],
+[
+"t/405b.jpg",
+768,
+1024
+]
+],
+"p": [
+85.714,
+81.818
+]
+},
+{
+"no": "403",
+"yer": "elcik",
+"ad": "Üzümlü kabartma",
+"eski": "Belirlenemedi",
+"simdi": "Duvar taşı",
+"olcu": "50 × 35 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Cami duvarının en alt sırasında duran kabartmalı taş. Yuvarlak kıvrılan asma dalının içinde üzüm salkımları ve yaprak görülüyor. Hemen solunda kapı biçimli bir mezar taşı var. Asma ve üzüm mezar taşlarında da kullanılan bir süs olduğu için mezar anıtı parçası olabilir. Alt kenarı zemine gömülü.",
+"f": [
+[
+"t/403a.jpg",
+1024,
+768
+],
+[
+"t/403b.jpg",
+1024,
+768
+]
+],
+"p": [
+100.0,
+81.818
+]
+},
+{
+"no": "403b",
+"yer": "elcik",
+"ad": "Kabaralı mermer kuşak",
+"eski": "Friz ya da korniş",
+"simdi": "Bahçe duvarı taşı",
+"olcu": "20 × 130 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Bahçe duvarının içinde yatay duran uzun bezemeli mermer kuşak. Birbirine geçen şerit örgülerin arasında dilimli yuvarlak kabaralar sıralanıyor. Üstü ve altı harçla kapatılmış. Örgü ve kabaraların birlikte kullanılması nedeniyle Bizans dönemi olabilir. 130 cm taşın uzunluğudur.",
+"f": [
+[
+"t/403ba.jpg",
+768,
+1024
+],
+[
+"t/403bb.jpg",
+768,
+1024
+]
+],
+"p": [
+0.0,
+90.909
+],
+"kn": "403"
+},
+{
+"no": "410b",
+"yer": "elcik",
+"ad": "Oyulmuş başlık",
+"eski": "Sütun başlığı",
+"simdi": "Açıkta duruyor",
+"olcu": "55 × 57 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Cami bahçesinde duran iri taş. Üst köşelerinde kıvrımlı kabartmalar, yan yüzlerinde dikey dilimler var, gövdesi aşağı doğru daralıyor. Üstüne derin yuvarlak bir çukur açılmış, içinde su birikiyor. Sonradan oyulmuş bir sütun başlığı olabilir.",
+"f": [
+[
+"t/410ba.jpg",
+768,
+1024
+],
+[
+"t/410bb.jpg",
+768,
+1024
+]
+],
+"p": [
+14.286,
+90.909
+],
+"kn": "410"
+},
+{
+"no": "401b",
+"yer": "elcik",
+"ad": "Silmeli blok",
+"eski": "Yapı taşı",
+"simdi": "Açıkta duruyor",
+"olcu": "62 × 60 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Cami bahçesinde, otların arasında yatan mimari blok. Görünen üst yüzü kaba ve aşınmış. Yan yüzünün altında yatay silmeler var. Ters duran bir korniş ya da kaide parçası olabilir.",
+"f": [
+[
+"t/401ba.jpg",
+768,
+1024
+],
+[
+"t/401bb.jpg",
+768,
+1024
+]
+],
+"p": [
+28.571,
+90.909
+],
+"kn": "401"
+},
+{
+"no": "401",
+"yer": "elcik",
+"ad": "Kanallı blok",
+"eski": "Yapı taşı",
+"simdi": "Açıkta duruyor",
+"olcu": "72 × 88 cm",
+"durum": "Aşınmış",
+"malz": "Renkli mermer",
+"nots": "Cami bahçesinin köşesinde duran iri blok. Ortasından derin ve geniş bir kanal geçiyor. Yüzünde köşeli, sığ bir oyuk var. Kenarları yuvarlanmış. Yazı gözlemlenemedi.",
+"f": [
+[
+"t/401a.jpg",
+768,
+1024
+],
+[
+"t/401b.jpg",
+768,
+1024
+]
+],
+"p": [
+42.857,
+90.909
+]
+},
+{
+"no": "400",
+"yer": "elcik",
+"ad": "Sütun parçası",
+"eski": "Sütun gövdesi",
+"simdi": "Açıkta duruyor",
+"olcu": "33 × 54 cm",
+"durum": "Kırık",
+"malz": "Renkli mermer",
+"nots": "Duvar dibinde, otların arasında yatan mermer sütun gövdesi parçası. Yivsiz. Bir ucu düz, öbür ucu eğik kırılmış. Yazı ve bezeme gözlemlenemedi.",
+"f": [
+[
+"t/400a.jpg",
+768,
+1024
+],
+[
+"t/400b.jpg",
+768,
+1024
+]
+],
+"p": [
+57.143,
+90.909
+]
+},
+{
+"no": "402",
+"yer": "elcik",
+"ad": "Oyuk taş",
+"eski": "Belirlenemedi",
+"simdi": "Açıkta duruyor",
+"olcu": "44 × 52 cm",
+"durum": "Kırık",
+"malz": "Emin değilim",
+"nots": "Camiye yakın çimenlik alanda duran, ortasına yuvarlak bir çukur oyulmuş taş. Dibek olarak kullanılmış olabilir. Kenarları kırık ve düzensiz. Yazı ve bezeme gözlemlenemedi, antik olduğunu gösteren bir iz yok.",
+"f": [
+[
+"t/402a.jpg",
+768,
+1024
+],
+[
+"t/402b.jpg",
+768,
+1024
+]
+],
+"p": [
+71.429,
+90.909
+]
+},
+{
+"no": "404",
+"yer": "elcik",
+"ad": "Sulama yerindeki blok",
+"eski": "Belirlenemedi",
+"simdi": "Sulama yerinde",
+"olcu": "30 × 145 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Köyün hayvan sulama yerinin başında, taşların üstüne yatay konmuş uzun blok. Üst yüzü ve kenarları aşınmış, yüzeyi likenli. Bir ucunda oyuk görülüyor. Yazı ve bezeme gözlemlenemedi. 145 cm taşın uzunluğudur.",
+"f": [
+[
+"t/404a.jpg",
+1024,
+768
+],
+[
+"t/404b.jpg",
+768,
+1024
+]
+],
+"p": [
+85.714,
+90.909
+]
+},
+{
+"no": "421",
+"yer": "dinek",
+"ad": "Köşeleri kıvrımlı başlık",
+"eski": "Sütun başlığı",
+"simdi": "Sütun başlığı",
+"olcu": "30 × 32 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Dinek Camii'nin ön cephesinde, kapının solundaki sütunun başlığı. Altta akantusa benzeyen yapraklar, köşelerde kıvrımlar, üstte içe kavisli tabla var. Bu özellikleriyle Korint başlığına benziyor. Yaprak uçları kırık, üzeri boyalı.",
+"f": [
+[
+"t/421a.jpg",
+768,
+1024
+],
+[
+"t/421b.jpg",
+768,
+1024
+]
+],
+"p": [
+100.0,
+90.909
+]
+},
+{
+"no": "409",
+"yer": "dinek",
+"ad": "Cephedeki sütun",
+"eski": "Sütun gövdesi",
+"simdi": "Cephe sütunu",
+"olcu": "45 × 320 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Dinek Camii'nin ön cephesinde, kapının solundaki sütunun gövdesi. Yivsiz, üst ucunda halka silme var. Üst bölümünde boydan boya çatlak, yüzeyinde boya görülüyor. Üstünde yivli kısa bir parça ile akantus yapraklı başlık duruyor.",
+"f": [
+[
+"t/409a.jpg",
+768,
+1024
+],
+[
+"t/409b.jpg",
+768,
+1024
+]
+],
+"p": [
+0.0,
+100.0
+]
+},
+{
+"no": "406",
+"yer": "dinek",
+"ad": "Dilimli sütun",
+"eski": "Sütun gövdesi",
+"simdi": "Taşıyıcı sütun",
+"olcu": "70 × 225 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Dinek Camii'nin içinde tavanı taşıyan dört taş sütundan biri. Yüzeyi dikey ve düz dilimlerle işlenmiş, dilimlerin arası belirgin. Alt bölümü çiniyle kaplı, üst ucu sıva başlığın içinde kalıyor. Yazı gözlemlenemedi. Boyası cami görevlisince büyük ölçüde kaldırılmış.",
+"f": [
+[
+"t/406a.jpg",
+768,
+1024
+],
+[
+"t/406b.jpg",
+768,
+1024
+]
+],
+"p": [
+14.286,
+100.0
+]
+},
+{
+"no": "407",
+"yer": "dinek",
+"ad": "Kazıma izli sütun",
+"eski": "Sütun gövdesi",
+"simdi": "Taşıyıcı sütun",
+"olcu": "70 × 250 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Dinek Camii'nin içinde tavanı taşıyan dört taş sütundan biri. Yüzeyi düzensiz ve yer yer kırık, sıva ve boya kalıntısı var. Çininin hemen üstünde haça benzeyen küçük bir kazıma iz görülüyor; bilerek yapılıp yapılmadığı belli değil. Alt bölümü çiniyle kaplı, üst ucu sıva başlığın içinde kalıyor. Boyası kısmen kaldırılmış; iz, boyası açılan bölümde.",
+"f": [
+[
+"t/407a.jpg",
+768,
+1024
+],
+[
+"t/407b.jpg",
+768,
+1024
+]
+],
+"p": [
+28.571,
+100.0
+]
+},
+{
+"no": "405b",
+"yer": "dinek",
+"ad": "İçerideki sütun",
+"eski": "Sütun gövdesi",
+"simdi": "Taşıyıcı sütun",
+"olcu": "70 × 350 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Dinek Camii'nin içinde tavanı taşıyan dört taş sütundan biri. Gövdenin bir bölümünde dikey ve düz yüzler seçiliyor, bir yerinde kırık var. Yüzeyinde sıva kalıntısı görülüyor. Alt bölümü çiniyle kaplı, üst ucu sıva başlığın içinde kalıyor. Boyası büyük ölçüde kaldırılmış.",
+"f": [
+[
+"t/405ba.jpg",
+768,
+1024
+],
+[
+"t/405bb.jpg",
+768,
+1024
+]
+],
+"p": [
+42.857,
+100.0
+],
+"kn": "405"
+},
+{
+"no": "408",
+"yer": "dinek",
+"ad": "Girişteki sütun",
+"eski": "Sütun gövdesi",
+"simdi": "Taşıyıcı sütun",
+"olcu": "71 × 300 cm",
+"durum": "Aşınmış",
+"malz": "Emin değilim",
+"nots": "Dinek Camii'nin içinde, girişe yakın duran ve tavanı taşıyan dört taş sütundan biri. Yüzeyi koyu lekeli, sıva ve boya kalıntısı var. Alt bölümü çiniyle kaplı, üst ucu sıva başlığın içinde kalıyor. Yazı ve bezeme gözlemlenemedi. Boyası kayıt sırasında kısmen kaldırılmıştı.",
+"f": [
+[
+"t/408a.jpg",
+768,
+1024
+],
+[
+"t/408b.jpg",
 768,
 1024
 ]
@@ -2253,14 +2717,14 @@ const VERI={
 ]
 };
 const BEL=['Sivrihisar Belediyesi gezi rehberi','https://sivrihisar.bel.tr/sivrihisar/gezi-rehberi/'];
-const DOS='Dosseman, Wikimedia Commons, CC BY-SA 4.0',BF='Sivrihisar Belediyesi',PF='Proje arşivi',ML='Mark Landon, Wikimedia Commons, CC BY 4.0';
+const DOS='Dosseman, Wikimedia Commons, CC BY-SA 4.0',BF='Sivrihisar Belediyesi',PF='Proje arşivi',KES=n=>['O. Keskin, Bütün Yönleriyle Sivrihisar, s. '+n,'#kaynakca'],ML='Mark Landon, Wikimedia Commons, CC BY 4.0';
 const KKD=['Sivrihisar geleneksel kent dokusu makalesi','https://www.researchgate.net/publication/350208590_SIVRIHISAR_GELENEKSEL_KENT_DOKUSUNUN_KORUMA_BAGLAMINDA_DEGERLENDIRILMESI'];
 const YER={
 ulu:{ad:'Ulu Cami',tur:'Cami',f:'f/ulu_gece.jpg',k:BF,oz:'Antik başlıklar 67 ahşap direğin arasında.',
  m:['En eski kitabesi 1231-32 tarihli. Yapı bugünkü biçimini 1274’te Emineddin Mikail döneminde aldı, 1440’ta Hızır Bey onarttı. UNESCO Dünya Mirası Listesi’nde yer alıyor.','Çatıyı 67 ahşap direk taşıyor. Bu direklerin 19’unun üstünde mermer sütun başlığı var. Başlıkların Pessinus’tan getirildiği yaygın bir görüş.','Ceviz minber 1924’te Kılıç Mescidi’nden buraya taşındı. O mescitten geriye yalnızca minaresi kaldı.'],
- uy:'Cami restorasyonda olduğu için içerideki taşlar yerinde kaydedilemedi. Bilgiler ve fotoğraflar kaynaklardan alındı.',
+ uy:'Camiye giriş izni çıkmadığı için içerideki taşlar yerinde kaydedilemedi. Bilgiler ve fotoğraflar kaynaklardan alındı.',
  g:[['f/ulu_baslik.jpg','Ahşap direğin üstünde mermer başlık',DOS],['f/ulu_ic.jpg','Direkler ve mermer altlıklar',BF],['f/ulu_mahfil.jpg','Mahfilden direk başlıkları',BF],['f/ulu_minber.jpg','Kılıç Mescidi’nden gelen minber',DOS],['f/ulu_2007.jpg','Avlu ve kapı, 2007',DOS],['f/ulu_kilim.jpg','Restorasyondan önce, 2012',DOS],['f/alemsah.jpg','Hemen yanında: Alemşah Kümbeti, 1328',BF],['f/alemsah_kapi.jpg','Alemşah Kümbeti’nin taç kapısı',BF]],
- s:[['Belediye, Ulu Cami',BEL[1]+'sivrihisar-ulu-camii/']],bag:['kilic','Minberin geldiği yer: Kılıç Mescidi Minaresi']},
+ s:[KES('170-175'),['Belediye, Ulu Cami',BEL[1]+'sivrihisar-ulu-camii/']],bag:['kilic','Minberin geldiği yer: Kılıç Mescidi Minaresi']},
 kilic:{ad:'Kılıç Mescidi Minaresi',tur:'Minare',f:'f/kilic_genel.jpg',k:BF,oz:'Mescidi yok olmuş, minaresi ayakta.',
  m:['Halk arasında “Camisiz Minare” deniyor. Ahşap mescidi yıkılmış, geriye çini kuşaklı bu minare kalmış.','Adı için iki anlatı var. Birine göre ilçe kılıçla alınmış ve ilk hutbe burada okunmuş. Öbürüne göre ad, Oğuz boylarından Kılıç aşiretinden geliyor. Araştırmacı Tahsin Özalp yapıyı 12. yüzyıla tarihliyor.','Kaidesine yakından bakın. Alt sıradaki bir blokta daire içinde haça benzer bir kabartma duruyor.'],
  g:[['f/kilic.jpg','Minarenin kaidesi ve kapısı',BF],['f/ulu_minber.jpg','Mescidin minberi bugün Ulu Cami’de',DOS]],
@@ -2278,45 +2742,52 @@ akdogan:{ad:'Akdoğan Mescidi ve Çeşmesi',tur:'Cami',f:'f/akdogan.jpg',k:BF,oz
  s:[['Belediye, Akdoğan Mescidi',BEL[1]+'akdogan-mescidi/']],cesme:1},
 karakadin:{ad:'Karakadın Çeşmesi',tur:'Çeşme',f:'t/063b.jpg',k:PF,oz:'Suyu hâlâ akıyor, yalağı çatlak.',
  m:['Yapraklar arasında kalmış bir çeşme. Yalağı tek parça beyaz mermerden oyulmuş ve suyu bugün de akıyor.','Yalağın kenarındaki çatlak büyürse taş kaybedilebilir. Çeşmenin tarihiyle ilgili yazılı bilgiye ulaşılamadı.'],g:[],s:[],cesme:1},
-mavikadin:{ad:'Mavi Kadın Çeşmesi',tur:'Çeşme',f:'t/065b.jpg',k:PF,oz:'Adını mahalleli söyledi.',
- m:['Çeşmenin adını mahalle sakinleri verdi. Sol ayağındaki damarlı mermer, çeşmenin en büyük taşlarından biri.','Çeşmenin tarihiyle ilgili yazılı bilgiye ulaşılamadı.'],g:[],s:[],cesme:1},
+mavikadin:{ad:'Mavi Kadın Çeşmesi',tur:'Çeşme',f:'t/065b.jpg',k:PF,oz:'Adını yaptıran kadından almış.',
+ m:['Orhan Keskin’e göre çeşmeyi 1378’de Ahi Paşa’nın eşi Mavi Kadın yaptırdı. Mahalleli de çeşmeyi bugün aynı adla anıyor.','Sol ayağındaki damarlı mermer, çeşmenin en büyük taşlarından biri.'],g:[],s:[KES(290)],cesme:1},
 balaban:{ad:'Balaban Camii ve Çeşmesi',tur:'Cami',f:'t/006b.jpg',k:PF,oz:'Minaresinin kaidesi bir taş koleksiyonu.',
- m:['Caminin kitabesi yok. Kaynaklar 14. yüzyıla tarihliyor ve yaptıranın Sofya fatihi Balaban Paşa olduğunu kabul ediyor.','Minare kaidesinde akantus yapraklı bir blok, halkalı bezeme kuşakları ve kapının iki yanında ince sütunlar var. Önündeki çeşmenin de Balaban Paşa’ya ait olduğu düşünülüyor.'],
- g:[],s:[['Eskişehir Kültür ve Turizm Müdürlüğü','http://www.eskisehirkulturturizm.gov.tr/yazdir?59755FADF52DFAF9A4368BCE01F541EB'],KKD],cesme:1},
+ m:['Caminin kitabesi yok. Kaynaklar 14. yüzyıla tarihliyor ve yaptıranın Sofya fatihi Balaban Paşa olduğunu kabul ediyor.','Minare kaidesinde akantus yapraklı bir blok, halkalı bezeme kuşakları ve kapının iki yanında ince sütunlar var. Önündeki çeşmenin de Balaban Paşa’ya ait olduğu düşünülüyor.','Cami 1940’larda satışa çıkarılmış, mahalleli satın alıp yıkılmaktan kurtarmış.'],
+ g:[],s:[KES('206-207'),['Eskişehir Kültür ve Turizm Müdürlüğü','http://www.eskisehirkulturturizm.gov.tr/yazdir?59755FADF52DFAF9A4368BCE01F541EB'],KKD],cesme:1},
 demirci:{ad:'Demirci Çeşmesi',tur:'Çeşme',f:'t/009b.jpg',k:PF,oz:'İki ayağı da sütun, biri kırık.',
  m:['Çeşmenin kemerini iki yuvarlak taş taşıyor. Sağdaki ortasından kırılmış ve harçla yapıştırılmış.','Tarihiyle ilgili yazılı bilgiye ulaşılamadı.'],g:[],s:[],cesme:1},
 akcami:{ad:'Ak Cami',tur:'Cami',f:'f/akcami.jpg',k:DOS,oz:'Mermer bloklar minarenin temelinde.',
- m:['Minaresi 1793-94 tarihli. Kaidesinde gri damarlı büyük mermer bloklar kullanılmış.','En alt sıradaki silmeli taş, daha eski bir yapının kaidesinden ya da kornişinden kalmış olabilir.'],g:[],s:[KKD]},
+ m:['Minaresi 1793-94 tarihli. Kaidesinde gri damarlı büyük mermer bloklar kullanılmış.','En alt sıradaki silmeli taş, daha eski bir yapının kaidesinden ya da kornişinden kalmış olabilir.','Eski cami 1942’de yıkıldı ve enkazı satıldı. Orhan Keskin’e göre iki mermer direğinden biri şehitliğe, öbürü Hoşkadem Camii’nin kapısının yanına gitti. Bugünkü cami 1994’te açıldı.'],g:[],s:[KES(232),KKD],bag:['anitsutun','Direklerden birinin yeni yeri: Anıt sütun']},
 seydiler:{ad:'Seydiler Hamamı',tur:'Hamam',f:'t/050b.jpg',k:PF,oz:'Dört mermer sütun, ters duran başlıklar.',
  m:['Kaynaklar hamamı Nuriye Bacı’nın yaptırdığını yazıyor ama tarihte ayrılıyor: 14. yüzyıl ya da 1490. Ahşap soyunmalık 17. yüzyılda eklenmiş.','Soyunmalığın galerisini dört mermer sütun taşıyor. Üstlerinde akantus yapraklı başlıklar var. Üçünün altındaki kaide de aslında ters çevrilmiş bir sütun başlığı.','Burada kaydedilen 11 taşın hiçbiri “kırık” durumda değil.'],
- g:[],s:[['Tarih Gezisi, Seydiler Hamamı','https://tarihgezisi.com/hamamlar/seydiler-hamami-sivrihisar-eskisehir/']]},
+ g:[['f/sey_ic.jpg','Soyunmalık, dört sütun ve şadırvan',PF]],s:[['Tarih Gezisi, Seydiler Hamamı','https://tarihgezisi.com/hamamlar/seydiler-hamami-sivrihisar-eskisehir/']]},
 seyitmahmud:{ad:'Seyyid Mahmud Süzani Türbesi',tur:'Türbe',f:'t/026b.jpg',k:PF,oz:'Bahçesinde sütun başlıkları bekliyor.',
- m:['Selçuklu dönemi âlimi Seyyid Şeyh Mahmud Süzani’nin külliyesinden türbe ve mescit kalmış. İki katlı yapıya eyvanlı bir girişten çıkılıyor.','Bahçesindeki üç sütun başlığı ve kabartmalı levha açıkta duruyor. İki başlık, Ulu Cami’nin direklerindeki kıvrımlı başlıkları andırıyor.'],g:[['f/suzani_2007.jpg','Türbenin onarımı, 2007',DOS]],
- s:[['Belediye, Süzani Külliyesi',BEL[1]+'seyyid-seyh-mahmud-suzani-kulliyesi-ve-turbesi/']]},
+ m:['Selçuklu dönemi âlimi Seyyid Şeyh Mahmud Süzani’nin külliyesinden türbe ve mescit kalmış. İki katlı yapıya eyvanlı bir girişten çıkılıyor.','Bahçesindeki üç sütun başlığı ve kabartmalı levha açıkta duruyor. İki başlık, Ulu Cami’nin direklerindeki kıvrımlı başlıkları andırıyor.','Türbenin içinde, duvarın dibinde kapı biçimli bir taş var. Orhan Keskin’in kitabında türbenin mihrabı olarak geçiyor. Biçimi ise Pessinus’taki kapılı mezar taşlarına benziyor.'],g:[['f/sey_turbe.jpg','Külliyenin eyvanlı mescidi',PF],['f/sey_bahce.jpg','Bahçeye inen basamaklar',PF],['f/suzani_2007.jpg','Türbenin onarımı, 2007',DOS]],
+ s:[KES('248-252'),['Belediye, Süzani Külliyesi',BEL[1]+'seyyid-seyh-mahmud-suzani-kulliyesi-ve-turbesi/']]},
 kursunlu:{ad:'Kurşunlu Cami ve Çeşmesi',tur:'Cami',f:'f/kursunlu_cesme.jpg',k:DOS,oz:'Çeşmenin yanında kocaman bir lahit.',
  m:['Şeyh Baba Yusuf’un yaptırdığı caminin kitabesi 1492’yi gösteriyor. Yerinde daha önce 1343 tarihli bir mescit vardı.','Önündeki çeşmenin sütunları mermer. Soldaki sütun, ters çevrilmiş bir başlığın üstünde duruyor. Çeşmenin yanında beşik çatı kapaklı bir lahit var.','1861’de basılan bir Fransız dergisi, Sivrihisar’da “çeşme olarak kullanılan Yunan mezarı”nı çizmiş. Çizimdeki lahdin bu lahit olup olmadığı bilinmiyor.'],
  uy:'Avludaki taşların bir bölümü kaydedildi, tamamı değil.',
- g:[['f/gravur_lahit.jpg','1861: “Çeşme olarak kullanılan Yunan mezarı”','Pelcoq, Le Tour du monde, 1861, kamu malı'],['f/kursunlu_lahit.jpg','2012: çeşmenin yanındaki lahit',DOS],['f/kursunlu.jpg','Cami ve çeşme, 2012',DOS]],
+ g:[['f/kur_cesme.jpg','Çeşmede ölçü ve kayıt, Aralık 2026',PF],['f/kur_hazire.jpg','Caminin mezarlığı',PF],['f/gravur_lahit.jpg','1861: “Çeşme olarak kullanılan Yunan mezarı”','Pelcoq, Le Tour du monde, 1861, kamu malı'],['f/kursunlu_lahit.jpg','2012: çeşmenin yanındaki lahit',DOS],['f/kursunlu.jpg','Cami ve çeşme, 2012',DOS]],
  s:[['Kültür Portalı, Kurşunlu Cami','https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/kursunlu-camii-sivrihisar'],['Le Tour du monde, 1861','https://fr.wikisource.org/wiki/Excursion_agricole_dans_le_nord_de_l%E2%80%99Anatolie']],cesme:1},
 hazinedar:{ad:'Hazinedar Camii',tur:'Cami',f:'f/hazinedar.jpg',k:BF,oz:'İçinde Kâbe resmi, önünde bezemeli blok.',
  m:['Belediyeye göre camiyi 1274’te Selçuklu hazinedarı Necibüddin Mustafa yaptırdı. Bazı yayınlar yapıyı 15. yüzyıla tarihliyor.','İçinde Mekke, Medine ve Kudüs resimleri var. Dışarıda, pencerenin altında sarmal bezemeli bir mermer blok duruyor.','Güneyindeki çeşmenin duvarında kapı biçimli bir mezar taşı parçası var.'],
- g:[['f/hazinedar_2007.jpg','Hazinedar Camii, 2007',DOS],['f/hazinedar_kapi.jpg','Kapısı ve karşıda Hoşkadem Camii',BF]],s:[['Belediye, Hazinedar Camii',BEL[1]+'hazinedar-camii-hoskadem-camii/']],cesme:1},
+ g:[['f/hazinedar_2007.jpg','Hazinedar Camii, 2007',DOS],['f/hazinedar_kapi.jpg','Kapısı ve karşıda Hoşkadem Camii',BF],['f/haz_cesme.jpg','Caminin güneyindeki çeşme',PF]],s:[['Belediye, Hazinedar Camii',BEL[1]+'hazinedar-camii-hoskadem-camii/']],cesme:1},
 hoskadem:{ad:'Hoşkadem Camii',tur:'Cami',f:'f/hoskadem.jpg',k:BF,oz:'Bir mezar taşı pencerenin yanında.',
- m:['Hacı Hoşkadem’in yaptırdığı cami 15. yüzyıla tarihleniyor. Hazinedar Camii ile aynı meydanı paylaşıyor.','Bahçe girişinde iki sütun gövdesi kapı direği olmuş. Duvarda üçgen alınlıklı, rozetli bir mezar taşı duruyor.'],g:[['f/hoskadem_tugla.jpg','Tuğla ve taş bezeme, 2007',DOS]],
- s:[['Belediye, Hoşkadem Camii',BEL[1]+'hazinedar-camii-hoskadem-camii/'],['Eskişehir Turizm Rehberi','https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/eskisehir-turizm-rehberi_1547812770.pdf']]},
+ m:['Kaynaklar caminin tarihinde ayrılıyor: 1274 ya da 15. yüzyıl. Hazinedar Camii ile aynı meydanı paylaşıyor.','Bahçe girişinde iki sütun gövdesi kapı direği olmuş. Duvarda üçgen alınlıklı, rozetli bir mezar taşı duruyor.','Orhan Keskin, 1942’de yıkılan Ak Cami’nin mermer direklerinden birinin bu caminin dış kapısı yanında olduğunu yazıyor. Bahçe girişindeki iki sütundan hangisi olduğu bilinmiyor.'],g:[['f/hoskadem_tugla.jpg','Tuğla ve taş bezeme, 2007',DOS]],
+ bag:['akcami','Direğin geldiği yer: Ak Cami'],s:[KES('201-205, 232'),['Belediye, Hoşkadem Camii',BEL[1]+'hazinedar-camii-hoskadem-camii/'],['Eskişehir Turizm Rehberi','https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/eskisehir-turizm-rehberi_1547812770.pdf']]},
 hudayi:{ad:'Aziz Mahmud Hüdâyi Camii',tur:'Cami',f:'f/hudayi_ic.jpg',k:BF,oz:'Girişteki direkler mermer kaidelere oturuyor.',
  m:['Camiyi 1591’de, Sivrihisar’dan yetişen Aziz Mahmud Hüdâyi yaptırdı. Yapı 1890’larda yenilendiği için “Yeni Cami” diye de biliniyor.','Son cemaat yerinin ahşap direkleri silmeli mermer kaidelerin üstünde. Avluda yivli bir paye parçası duruyor.'],
- uy:'Taşların bir bölümü kaydedildi, tamamı değil.',g:[],s:[['Belediye, Aziz Mahmud Hüdâyi Camii',BEL[1]+'aziz-mahmud-hudayi-camii/'],['Eskişehir Turizm Rehberi','https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/eskisehir-turizm-rehberi_1547812770.pdf']]},
+ uy:'Taşların bir bölümü kaydedildi, tamamı değil.',g:[['f/hud_kaide.jpg','Direk kaidesi ve mermer kaplı duvar',PF]],s:[['Belediye, Aziz Mahmud Hüdâyi Camii',BEL[1]+'aziz-mahmud-hudayi-camii/'],['Eskişehir Turizm Rehberi','https://www.kalkinmakutuphanesi.gov.tr/assets/upload/dosyalar/eskisehir-turizm-rehberi_1547812770.pdf']]},
 yenice:{ad:'Yenice Camii ve Çeşmesi',tur:'Cami',f:'t/072b.jpg',k:PF,oz:'Minaresinde iki antik mezar taşı.',
- m:['Minare kaidesindeki taşlardan biri, yan yatırılmış bir mezar taşı. Üzerinde çelenk, tarak, ayna ve iğ kabartmaları ile Yunanca bir yazı seçiliyor.','Aynı kaidede ikinci bir mezar taşı daha var. Bu taş iki kanatlı bir kapı biçiminde. Frigya ve Galatya’da Roma döneminde mezar taşları böyle yapılırdı. Kapı, ölünün evine açılan geçidi anlatıyor.','Yakınındaki çeşmenin yanında rozetli uzun bir blok oturma yeri olmuş. Cami ve çeşmenin tarihiyle ilgili yazılı bilgiye ulaşılamadı.'],g:[],s:[],cesme:1},
+ m:['Minare kaidesindeki taşlardan biri, yan yatırılmış bir mezar taşı. Üzerinde çelenk, tarak, ayna ve iğ kabartmaları ile Yunanca bir yazı seçiliyor.','Aynı kaidede ikinci bir mezar taşı daha var. Bu taş iki kanatlı bir kapı biçiminde. Frigya ve Galatya’da Roma döneminde mezar taşları böyle yapılırdı. Kapı, ölünün evine açılan geçidi anlatıyor.','Yakınındaki çeşmenin yanında rozetli uzun bir blok oturma yeri olmuş. Caminin 1884’te yapıldığı yazılıyor.'],g:[],s:[KKD],cesme:1},
 zaimaga:{ad:'Zaimağa Konağı',tur:'Konak',f:'f/zaimaga.jpg',k:BF,oz:'Bakanlar Kurulu 1922’de burada toplandı.',
  m:['Kurtuluş Savaşı sırasında Bakanlar Kurulu, Ankara dışındaki ilk toplantısını burada yaptı. Mustafa Kemal ve bakanlar 24 Mart 1922’de Sivrihisar’a gelip ateşkes önerisini görüştü.','Belediyenin anlatımına göre konağın sokaktan çıkılan çift yönlü merdiveni devşirme mermerle kaplı.'],g:[],s:[['Belediye, Zaimağa Konağı',BEL[1]+'zaim-aga-konagi/']]},
 anitsutun:{ad:'Seyir Alanı Anıt Sütunu',tur:'Anıt',f:'t/001b.jpg',k:PF,oz:'Baş aşağı duran bir başlık, üstünde sütun.',
- m:['İlçeye yukarıdan bakan alanda tek başına duran sütun, ters çevrilmiş bir mermer başlığın üstünde yükseliyor.','Çevrede anlatılana göre önce belediye binasının önündeydi, sonra mezarlığa, oradan da buraya taşındı.','2007’de çekilen bir fotoğrafta, Sivrihisar’da baş aşağı duran çok benzer bir başlık daha görülüyor. O başlığın bugün nerede olduğu bilinmiyor.'],g:[['f/baslik_2007.jpg','Benzer başlık, 2007',DOS],['f/pano_sehir.jpg','Sivrihisar, 2012',DOS]],s:[]},
+ m:['İlçeye yukarıdan bakan alanda tek başına duran sütun, ters çevrilmiş bir mermer başlığın üstünde yükseliyor.','Çevrede anlatılana göre önce belediye binasının önündeydi, sonra mezarlığa, oradan da buraya taşındı.','Orhan Keskin ise 1942’de yıkılan Ak Cami’nin mermer direklerinden birinin şehitliğe götürüldüğünü yazıyor. Bu sütun, anlatılan direk olmalı.','2007’de çekilen bir fotoğrafta, Sivrihisar’da baş aşağı duran çok benzer bir başlık daha görülüyor. O başlığın bugün nerede olduğu bilinmiyor.'],g:[['f/baslik_2007.jpg','Benzer başlık, 2007',DOS],['f/pano_sehir.jpg','Sivrihisar, 2012',DOS]],s:[KES(232)],bag:['akcami','Sütunun geldiği düşünülen yer: Ak Cami']},
 pessinus:{ad:'Pessinus',tur:'Antik kent',f:'f/pes_sutunlar.jpg',k:'Nabbegat, Wikimedia Commons, CC BY 4.0',oz:'Taşların çoğunun geldiği düşünülen kent.',
- m:['Pessinus’un kalıntıları bugün Ballıhisar’da, evlerin arasında duruyor. Tapınağın alt duvarları, tiyatronun basamakları ve kırık sütunlar hâlâ görülebiliyor.','Ballıhisar’daki açık hava müzesinde kapı biçimli mezar taşları da var. Birinin üstünde yatan bir aslan duruyor. Sivrihisar’da bir çeşmenin üstündeki başsız heykel bu aslana, Yenice Camii’nin minaresindeki taş da oradaki kapılara benziyor.'],
- g:[['f/pes_aslan.jpg','Üstünde aslan yatan kapı biçimli mezar anıtı',ML],['f/pes_kapi.jpg','Yelpaze süslü kapı biçimli mezar taşı',ML],['f/pes_tapinak.jpg','Tapınağın alt duvarları, 1993',ML],['f/pes_tiyatro.jpg','Tapınağın önündeki tiyatro basamakları, 1993',ML],['f/pes_muze.jpg','Pessinus buluntuları, Eskişehir Arkeoloji Müzesi','Harald the Bard, Wikimedia Commons, CC BY-SA 4.0']],
- s:[]},
+ m:['Pessinus’un kalıntıları bugün Ballıhisar’da, evlerin arasında duruyor. Tapınağın alt duvarları, tiyatronun basamakları ve kırık sütunlar hâlâ görülebiliyor.','Ballıhisar’daki açık hava müzesinde kapı biçimli mezar taşları da var. Birinin üstünde yatan bir aslan duruyor. Sivrihisar’da bir çeşmenin üstündeki başsız heykel bu aslana, Yenice Camii’nin minaresindeki taş da oradaki kapılara benziyor.','19. yüzyıl gezgini Charles Texier, buradaki mezarların ve yazılı taşların kolay söküldükleri için Sivrihisar’a taşındığını yazmış.','Ekip 27 Aralık 2026’da Ballıhisar’ı gezdi. Köyün evlerinde, kapı önlerinde ve duvar köşelerinde de antik taşlar görülüyor. Caminin 1951 tarihli minaresi yeniden biçimlendirilmiş taşlarla örülmüş olabilir.'],
+ g:[['f/bal_tiyatro.jpg','Tiyatronun basamakları incelenirken, Aralık 2026',PF],['f/bal_genel.jpg','Kalıntılar ve arkada köy',PF],['f/bal_yivli.jpg','Yivli sütun parçası',PF],['f/bal_bezeme.jpg','Bezemeli üst yapı parçası, SP 410',PF],['f/bal_duvar.jpg','Taş duvar örgüsü',PF],['f/bal_minare.jpg','Köy camisinin minaresi, 1951',PF],['f/bal_kapi.jpg','Kapı önünde mermer blok',PF],['f/bal_kose.jpg','Ev köşesinde mermer blok',PF],['f/pes_aslan.jpg','Üstünde aslan yatan kapı biçimli mezar anıtı',ML],['f/pes_kapi.jpg','Yelpaze süslü kapı biçimli mezar taşı',ML],['f/pes_tapinak.jpg','Tapınağın alt duvarları, 1993',ML],['f/pes_tiyatro.jpg','Tapınağın önündeki tiyatro basamakları, 1993',ML],['f/pes_muze.jpg','Pessinus buluntuları, Eskişehir Arkeoloji Müzesi','Harald the Bard, Wikimedia Commons, CC BY-SA 4.0']],
+ s:[['S. Aktaş Batar, Gazi Akademik Bakış, 38, 2026, s. 254','https://dergipark.org.tr/tr/download/article-file/6122570']]},
+elcik:{ad:'Elcik köyü',tur:'Köy',f:'f/elcik.jpg',k:PF,oz:'Kapılı mezar taşı cami duvarında.',
+ m:['Elcik’te antik taşlar caminin duvarında, minaresinde ve bahçesinde toplanmış. Duvarın en altında iki kanatlı kapı biçiminde bir mezar taşı ile üzüm salkımlı bir kabartma yan yana duruyor.','Bir taşın kemerinde Yunan harflerine benzeyen tek satırlık yazı var. Üstü sıva ve boyayla kapandığı için okunamıyor.','Bahçede içi oyulmuş bir sütun başlığı bekliyor. Köydeki bir bahçe duvarında ise yuvarlak kabaralı uzun bir mermer kuşak var.'],
+ uy:'Minaredeki kabartmalı ve yazılı taşlar henüz kaydedilmedi.',
+ g:[['f/elcik_yazit.jpg','Minare duvarındaki kabartmalı taşlar',PF],['f/elcik_bahce.jpg','Cami bahçesindeki taşlar',PF]],s:[],bag:['dinek','Öbür köy: Dinek']},
+dinek:{ad:'Dinek köyü',tur:'Köy',f:'f/dinek.jpg',k:PF,oz:'Caminin tavanını taş sütunlar taşıyor.',
+ m:['Dinek Camii’nin içinde ahşap tavanı dört taş sütun taşıyor. Alt bölümleri çiniyle, üst uçları sıvayla kaplı. Kapının iki yanında da birer sütun var. Soldakinin üstünde akantus yapraklı bir başlık duruyor.','Sütunlar yıllarca boyalı kalmış. Ekip 27 Aralık 2026’da geldiğinde boyaları temizleniyordu. Taşlar boyalı, yarı temizlenmiş ve temizlenmiş hâlleriyle kaydedildi.'],
+ g:[['f/dinek_ic.jpg','Caminin içi',PF],['f/dinek_kaide.jpg','Minarenin kaidesindeki büyük bloklar',PF],['f/dinek_kitabe.jpg','Duvara boyayla yazılmış kitabe',PF]],s:[],bag:['elcik','Öbür köy: Elcik']},
 eskihamam:{ad:'Eski hamam',tur:'Hamam',f:'f/hamam_ic.jpg',k:DOS,oz:'Kubbenin altında 1868 yazıyor.',
  m:['Kilisenin batısında, yamaçta duran harap bir hamam. Kaynaklarda Ermeni Hamamı adıyla geçiyor. Kubbeyi taşıyan kemerlerin arasında 1868 tarihi okunuyor.','Duvarlarda su akıtmak için delinmiş mermer levhalar duruyor. İkisinin üstünde yaprak kabartması var. Birinde kabartmanın çoğu kırılmış.'],
  uy:'Fotoğraflar 2007’den. Hamamın taşları henüz kaydedilmedi.',
