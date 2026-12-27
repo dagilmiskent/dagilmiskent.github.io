@@ -2103,7 +2103,7 @@ const VERI={
 ]
 },
 {
-"no": "402b",
+"no": "412",
 "yer": "elcik",
 "ad": "Yazılı kemer",
 "eski": "Yazılı taş",
@@ -2127,8 +2127,7 @@ const VERI={
 "p": [
 71.429,
 81.818
-],
-"kn": "402"
+]
 },
 {
 "no": "405",
@@ -2185,7 +2184,7 @@ const VERI={
 ]
 },
 {
-"no": "403b",
+"no": "413",
 "yer": "elcik",
 "ad": "Kabaralı mermer kuşak",
 "eski": "Friz ya da korniş",
@@ -2209,11 +2208,10 @@ const VERI={
 "p": [
 0.0,
 90.909
-],
-"kn": "403"
+]
 },
 {
-"no": "410b",
+"no": "414",
 "yer": "elcik",
 "ad": "Oyulmuş başlık",
 "eski": "Sütun başlığı",
@@ -2237,11 +2235,10 @@ const VERI={
 "p": [
 14.286,
 90.909
-],
-"kn": "410"
+]
 },
 {
-"no": "401b",
+"no": "411",
 "yer": "elcik",
 "ad": "Silmeli blok",
 "eski": "Yapı taşı",
@@ -2265,8 +2262,7 @@ const VERI={
 "p": [
 28.571,
 90.909
-],
-"kn": "401"
+]
 },
 {
 "no": "401",
@@ -2485,7 +2481,7 @@ const VERI={
 ]
 },
 {
-"no": "405b",
+"no": "420",
 "yer": "dinek",
 "ad": "İçerideki sütun",
 "eski": "Sütun gövdesi",
@@ -2509,8 +2505,7 @@ const VERI={
 "p": [
 42.857,
 100.0
-],
-"kn": "405"
+]
 },
 {
 "no": "408",
