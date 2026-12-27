@@ -2439,7 +2439,7 @@ const VERI={
 "olcu": "70 × 225 cm",
 "durum": "Aşınmış",
 "malz": "Emin değilim",
-"nots": "Dinek Camii'nin içinde tavanı taşıyan dört taş sütundan biri. Yüzeyi dikey ve düz dilimlerle işlenmiş, dilimlerin arası belirgin. Alt bölümü çiniyle kaplı, üst ucu sıva başlığın içinde kalıyor. Yazı gözlemlenemedi. Boyası cami görevlisince büyük ölçüde kaldırılmış.",
+"nots": "Dinek Camii'nin içinde tavanı taşıyan dört taş sütundan biri. Yüzeyi dikey ve düz dilimlerle işlenmiş, dilimlerin arası belirgin. Alt bölümü çiniyle kaplı, üst ucu sıva başlığın içinde kalıyor. Yazı gözlemlenemedi. Boyası büyük ölçüde kaldırılmış.",
 "f": [
 [
 "t/406a.jpg",
@@ -2692,6 +2692,21 @@ const VERI={
 "lon": 31.5351,
 "sira": 4,
 "uzak": 270
+},
+"elcik": {
+"lat": 39.51715,
+"lon": 31.5688,
+"koy": 1
+},
+"dinek": {
+"lat": 39.36077,
+"lon": 31.67236,
+"koy": 1
+},
+"pessinus": {
+"lat": 39.332,
+"lon": 31.583,
+"koy": 1
 }
 },
 "tur": [
